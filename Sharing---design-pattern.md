@@ -1,3 +1,7 @@
+### Singleton
+**What**
+Ensure that a class has only one instance and provide a global access point to access it
+
 ### Façade
 
 **What**
