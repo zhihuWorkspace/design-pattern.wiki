@@ -9,6 +9,15 @@ Ensure that a class has only one instance and provide a global access point to a
 
 ![image](https://user-images.githubusercontent.com/10722490/137830316-7b092b4b-d49e-48fb-a1c7-abae69883da0.png)
 
+### Observer
+**What**
+
+The Observer pattern offers a subscription model in which objects subscribe to an event and get notified when the event occurs. This pattern is the cornerstone of event driven programming, including JavaScript. The Observer pattern facilitates good object-oriented design and promotes loose coupling.
+
+**Diagram**
+
+![image](https://user-images.githubusercontent.com/10722490/137861220-41c836bc-6fc3-4ddd-a7c5-c97ae1144760.png)
+
 
 ### Façade
 
