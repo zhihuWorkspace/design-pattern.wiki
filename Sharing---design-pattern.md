@@ -1,6 +1,14 @@
 ### Singleton
+
 **What**
+
+The Singleton Pattern limits the number of instances of a particular object to just one. This single instance is called the singleton.
 Ensure that a class has only one instance and provide a global access point to access it
+
+**Diagram**
+
+![image](https://user-images.githubusercontent.com/10722490/137830316-7b092b4b-d49e-48fb-a1c7-abae69883da0.png)
+
 
 ### Façade
 
