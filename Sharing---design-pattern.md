@@ -9,6 +9,16 @@ Ensure that a class has only one instance and provide a global access point to a
 
 ![image](https://user-images.githubusercontent.com/10722490/137830316-7b092b4b-d49e-48fb-a1c7-abae69883da0.png)
 
+### State
+
+**What**
+The State pattern provides state-specific logic to a limited set of objects in which each object represents a particular state. This is best explained with an example.
+
+**Diagram**
+
+![image](https://user-images.githubusercontent.com/10722490/138020747-ef8a867c-a618-4c4e-aef6-5a74ae08657e.png)
+
+
 ### Observer
 **What**
 
