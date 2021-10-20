@@ -19,6 +19,15 @@ The State pattern provides state-specific logic to a limited set of objects in w
 ![image](https://user-images.githubusercontent.com/10722490/138020747-ef8a867c-a618-4c4e-aef6-5a74ae08657e.png)
 
 
+### Command
+**What**
+
+The Command pattern encapsulates actions as objects. Command objects allow for loosely coupled systems by separating the objects that issue a request from the objects that actually process the request. These requests are called events and the code that processes the requests are called event handlers.
+
+**Diagram**
+
+![image](https://user-images.githubusercontent.com/10722490/138059910-315e0964-f2f0-4d8b-ab68-1978941f38c4.png)
+
 ### Observer
 **What**
 
