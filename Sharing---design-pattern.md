@@ -14,6 +14,7 @@ Ensure that a class has only one instance and provide a global access point to a
 ![image](https://user-images.githubusercontent.com/10722490/137830316-7b092b4b-d49e-48fb-a1c7-abae69883da0.png)
 
 **Example**
+
 We can define a DB class, in charge of to connect with the database, and export only one db instance. This is very classic example
 
 ### State
@@ -25,7 +26,7 @@ The state mode allows an object to change its behavior when its internal state c
 
 ![image](https://user-images.githubusercontent.com/10722490/138020747-ef8a867c-a618-4c4e-aef6-5a74ae08657e.png)
 
-**example**
+**Example**
 
 Assume I have an order state,  the state involves draft, pending, approved, rejected ,canceled .etc. 
 what's the next state of draft is ? It must be pending.
@@ -41,6 +42,11 @@ The Command pattern encapsulates actions as objects. Command objects allow for l
 **Diagram**
 
 ![image](https://user-images.githubusercontent.com/10722490/138059910-315e0964-f2f0-4d8b-ab68-1978941f38c4.png)
+
+**Example**
+
+The classic case of command pattern is redux action process. we can define an action in redux, and provide an action creator function to generate a action object, the dispatch with the action object.
+
 
 ### Observer
 **What**
