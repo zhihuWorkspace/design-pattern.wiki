@@ -1,3 +1,7 @@
+### Brief
+![image](https://user-images.githubusercontent.com/10722490/138222935-e7f86bc3-6ca0-46b5-b874-827d3e617c6e.png)
+
+
 ### Singleton
 
 **What**
