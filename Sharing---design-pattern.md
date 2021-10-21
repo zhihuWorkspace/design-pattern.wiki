@@ -13,6 +13,9 @@ Ensure that a class has only one instance and provide a global access point to a
 
 ![image](https://user-images.githubusercontent.com/10722490/137830316-7b092b4b-d49e-48fb-a1c7-abae69883da0.png)
 
+**Example**
+We can define a DB class, in charge of to connect with the database, and export only one db instance. This is very classic example
+
 ### State
 
 **What**
