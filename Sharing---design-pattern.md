@@ -19,11 +19,18 @@ We can define a DB class, in charge of to connect with the database, and export 
 ### State
 
 **What**
-The State pattern provides state-specific logic to a limited set of objects in which each object represents a particular state. This is best explained with an example.
+The state mode allows an object to change its behavior when its internal state changes, and the object appears to modify its class
 
 **Diagram**
 
 ![image](https://user-images.githubusercontent.com/10722490/138020747-ef8a867c-a618-4c4e-aef6-5a74ae08657e.png)
+
+**example**
+
+Assume I have an order state,  the state involves draft, pending, approved, rejected ,canceled .etc. 
+what's the next state of draft is ? It must be pending.
+what's the  next state of pending is  ? It could be canceled | approved | rejected 
+So the state pattern design can help me to implement a series state changes flow.
 
 
 ### Command
