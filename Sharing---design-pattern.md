@@ -29,8 +29,11 @@ The state mode allows an object to change its behavior when its internal state c
 **Example**
 
 Assume I have an order state,  the state involves draft, pending, approved, rejected ,canceled .etc. 
+
 what's the next state of draft is ? It must be pending.
+
 what's the  next state of pending is  ? It could be canceled | approved | rejected 
+
 So the state pattern design can help me to implement a series state changes flow.
 
 
@@ -57,6 +60,9 @@ The Observer pattern offers a subscription model in which objects subscribe to a
 
 ![image](https://user-images.githubusercontent.com/10722490/137861220-41c836bc-6fc3-4ddd-a7c5-c97ae1144760.png)
 
+**Example**
+
+The classic case of observer pattern is redux state process. when reducer function changes the state.  The render function in relevant UI will be triggered and render with new state
 
 ### Façade
 
